@@ -2,7 +2,14 @@
 
 ### AI Software Engineer @ THINK | Generative AI | Backend Engineering
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/carthurrodrigues/](https://www.linkedin.com/in/carthurrodrigues/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/carthurrodrigues](https://github.com/carthurrodrigues)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=flat\&logo=github)" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/carthurrodrigues/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/SEU_USUARIO">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github" alt="GitHub" />
+  </a>
+</p>
 
 Building intelligent software solutions by combining software engineering, Generative AI, and product development.
 
