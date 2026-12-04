@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/carthurrodrigues/">
     <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/SEU_USUARIO">
+  <a href="https://github.com/devarthurrodriguess">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github" alt="GitHub" />
   </a>
 </p>
